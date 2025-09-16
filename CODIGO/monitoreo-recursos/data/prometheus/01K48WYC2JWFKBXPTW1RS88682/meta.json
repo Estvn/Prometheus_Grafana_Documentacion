@@ -1,0 +1,17 @@
+{
+	"ulid": "01K48WYC2JWFKBXPTW1RS88682",
+	"minTime": 1756929603137,
+	"maxTime": 1756936800000,
+	"stats": {
+		"numSamples": 137695,
+		"numSeries": 450,
+		"numChunks": 900
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01K48WYC2JWFKBXPTW1RS88682"
+		]
+	},
+	"version": 1
+}

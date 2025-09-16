@@ -1,0 +1,12 @@
+global:
+  scrape_interval: 15s # Cada 15s prometheus lee métricas
+
+scrape_configs: # Sistemas y hosts en los que tiene que hace Scrape
+
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['prometheus:9090']
+
+  - job_name: 'cadvisor'
+    static_configs:
+      - targets: ['cadvisor:8080']
